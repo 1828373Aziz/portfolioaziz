@@ -1,0 +1,28 @@
+kind = "web"
+previewPath = "/"
+title = "Graduate Portfolio"
+description = "A bilingual personal portfolio for a software engineering graduate, presenting work, education, experience, skills, and contact information."
+version = "1.0.0"
+id = "artifacts/graduate-portfolio"
+router = "path"
+
+[[services]]
+name = "web"
+paths = [ "/" ]
+localPort = 25225
+
+[services.development]
+run = "pnpm --filter @workspace/graduate-portfolio run dev"
+
+[services.production]
+build = [ "pnpm", "--filter", "@workspace/graduate-portfolio", "run", "build" ]
+serve = "static"
+publicDir = "artifacts/graduate-portfolio/dist/public"
+
+[[services.production.rewrites]]
+from = "/*"
+to = "/index.html"
+
+[services.env]
+PORT = "25225"
+BASE_PATH = "/"
