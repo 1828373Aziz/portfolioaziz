@@ -359,7 +359,7 @@ function Home() {
   const [menuOpen, setMenuOpen] = useState(false);
   const t = copy[language];
   const rtl = language === 'ar';
-  const cvUrl = `${import.meta.env.BASE_URL}assets/abdulaziz-alsaeed-cv.pdf`;
+  const cvUrl = `${import.meta.env.BASE_URL}assets/Abdulaziz_Alsaeed_CV1_FullStack.pdf1.pdf`;
   const projectFlowImage = `${import.meta.env.BASE_URL}assets/projectflow-dashboard.png`;
   const hultLogo = `${import.meta.env.BASE_URL}assets/companies/hult-prize-saudi-arabia.png`;
   const waiwimLogo = `${import.meta.env.BASE_URL}assets/companies/company-w.png`;
